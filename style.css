@@ -1,0 +1,30 @@
+*{
+margin: 0;
+padding: 0;
+}
+body{
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+font:bold 12px Archivo, Helvetica, sans-serif;
+background-color: rgb(255, 255, 255);
+}
+.clock{
+border: 1px solid #FFC5D3;
+color: white;
+padding: 80px;
+border-radius: 30px;
+background-color: #FFC5d3;
+}
+#Date{
+font-size: 30px !important;
+text-align: center;
+}
+.clock ul{
+list-style: none;
+display: flex;
+font-size: 90px;
+gap: 15px;
+}
+®
